@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.env
+.aws/
+*.pem
+*.key
+.DS_Store
